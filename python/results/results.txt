@@ -1,0 +1,13 @@
+BSD68 Image Denoising Results
+
+Gaussian(5,5)
+PSNR = 26.470
+SSIM = 0.7050
+
+Median
+PSNR = 25.732
+SSIM = 0.6612
+
+DWT bior4.4 Level 3
+PSNR = 25.774
+SSIM = 0.6889

@@ -1,0 +1,10 @@
+DTCWT BSD68 Denoising Results
+
+Method:
+Complex Dual Tree DWT (cplxdt)
+
+Level = 2
+Alpha = 0.5
+
+Average PSNR = 26.281
+Average SSIM = 0.6881
